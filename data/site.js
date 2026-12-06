@@ -202,6 +202,42 @@ window.SITE = {
         { src: "marine-biota-3", alt: "The Sighting Log page. Six dropdown filters sit across the top: season, state, species, life stage, year and distance band, each set to All. Below, a table titled Every Recorded Sighting lists observation ID, nearest city, distance band, scientific name, date, time, life stage and count. The first rows include a Mysticeti sighting off Fortaleza on 5 September 2015, a Delphinidae group of 8 off Santos on 8 April 2013 and a Stenella group of 50 off Cabo Frio on 20 January 2013, with alternating light purple row shading." },
         { src: "marine-biota-4", alt: "The cover slide of the Marine Biota Offshore Brazil report. A deep blue overlay sits over a photograph of a humpback whale leaping out of the sea, with its pectoral fin raised and spray behind it. The title reads Marine Biota Offshore Brazil and the subtitle reads What seismic survey vessels saw at sea, 2008 to 2023. A small credit line below gives the data source as the PGS biota data on mammal and turtle observations from HUB Ocean, licensed CC BY-NC 4.0, with the visualisation by Juliana Smith." }
       ]
+    },
+    {
+      id: "six-sigma-process-capability",
+      title: "Six Sigma Process Capability",
+      kind: "UK National Grid frequency dashboard",
+      summary: "Process capability on UK grid frequency, using DAX functions.",
+      tools: ["Power BI", "DAX UDFs", "Six Sigma", "NESO API"],
+      description: [
+        "A Power BI dashboard applying a reusable Six Sigma process control library, built as DAX user-defined functions, to UK electricity grid frequency data from NESO.",
+        "The functions (DPMO, Sigma Level, Cp/Cpk, Pp/Ppk, control limits, Nelson Rules) are model-agnostic, and the report pulls the current month's readings dynamically via NESO's CKAN API.",
+        "Cp/Cpk and Pp/Ppk diverge sharply in the results: short-term sigma understates true variation compared to the long-term, population-based measure, since consecutive one-second readings are highly autocorrelated."
+      ],
+      images: [
+        { src: "six-sigma-1", alt: "National Grid Frequency Capability dashboard. Four KPI cards show a sigma level above 6, DPMO of 0, Cpk of 95.32 and Ppk of 2.22, each labelled World class or Capable. A control chart of grid frequency for 30 and 31 August 2026 shows readings around 50 hertz between upper and lower control limits, with a few points flagged by Nelson Rule 1." }
+      ]
+    },
+    {
+      id: "integrated-programme-controls",
+      title: "Integrated Programme Controls",
+      kind: "Programme controls dashboard, 8 pages",
+      summary: "Schedule, earned value, cost and risk in one view.",
+      tools: ["Power BI", "Primavera P6", "Earned value", "Risk"],
+      description: [
+        "A Power BI dashboard that brings schedule, earned value, milestones, cost, and risk into a single integrated programme controls view.",
+        "Data was sourced from Primavera P6 exports, combined with actualised cost exports and a risk and opportunities register, so programme teams could track progress, spend, and risk exposure together in one place instead of switching between siloed source systems and tools."
+      ],
+      images: [
+        { src: "programme-controls-1", alt: "Programme Controls Reporting landing page. KPI cards show milestone variance of minus 31.3 percent, schedule variance of minus 9.1 percent, EV progress variance of minus 2.5 percent, CPI 0.90, SPI 0.91 and remaining budget of 18.4 million pounds. A table breaks the figures down for four projects, and buttons navigate to the Earned Value, Milestones, Schedule, Change, Risk and Opportunities pages." },
+        { src: "programme-controls-2", alt: "Earned Value Analysis page. KPI cards show planned value to date of 81.9 million pounds, earned value of 79.5 million, progress of 81.2 percent against 83.7 percent expected, and CPI of 0.90. Charts show a budget spending donut, actual spend versus budget per project, and planned versus earned value over time." },
+        { src: "programme-controls-3", alt: "Milestone Analysis page. KPI cards show 6 total milestones, 2 completed, 4 expected, completion of 33.3 percent and a variance of minus 50 percent. A line chart tracks milestone movement for one project across versions, a bar shows 33.3 percent completed and 66.7 percent open or late, and a table lists upcoming milestones with baseline and forecast dates." },
+        { src: "programme-controls-4", alt: "Schedule Analysis page. KPI cards show 974 activities started, 1,524 expected, 73 percent completion expected, 63.9 percent completion and an SPI of 0.91. An S-curve compares baseline and actual cumulative activity starts, a bar splits open and late from started activities, and a table lists activities in the next 30 days." },
+        { src: "programme-controls-5", alt: "Schedule Breakdown page. A Gantt chart from 2023 to 2027 lists activities with planned finish, baseline variance in days behind or ahead, and progress, with bars for baseline, planned and completed work and a cut-off line for March 2025." },
+        { src: "programme-controls-6", alt: "Change Analysis page. KPI cards show 17 approved and 3 pending changes, with 1.2 million pounds approved impact and 480 thousand pounds pending impact. A Pareto chart shows cost impact by change request, with a table of the largest approved requests by category such as design error and scope change." },
+        { src: "programme-controls-7", alt: "Risk Analysis page. KPI cards show 14 open risks, 9 closed risks, costs of 453 thousand pounds, an average schedule impact of 59.52 and 9 risks closing in the next 90 days. A likelihood and impact heat map, a table of risks closing in the next 30 days, and a breakdown of open risks by work breakdown structure are shown." },
+        { src: "programme-controls-8", alt: "Opportunities Realisation page. KPI cards show 35 realised opportunities, 24 open, 2.58 million pounds total cost realised and 6.08 million pounds total benefit expected. A cumulative column chart compares realised benefit with the baseline, beside a table of open opportunities ranked by expected benefit." }
+      ]
     }
   ]
 };
